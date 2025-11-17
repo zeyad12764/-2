@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صيدلية الفجر - الصيدلية الرقمية</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-pills"></i>
+                <span>صيدلية الفجر</span>
+            </div>
+            <nav class="nav">
+                <a href="#home">الرئيسية</a>
+                <a href="#medicines">الأدوية</a>
+                <a href="#doctors">الأطباء</a>
+                <a href="#about">من نحن</a>
+            </nav>
+            <div class="cart-icon" id="cartIcon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">صيدلية الفجر</h1>
+            <p class="hero-subtitle">صحتك هي أولويتنا</p>
+            <button class="btn-primary">تصفح الأدوية</button>
+        </div>
+        <div class="floating-pills">
+            <div class="pill pill-1"><i class="fas fa-pills"></i></div>
+            <div class="pill pill-2"><i class="fas fa-capsules"></i></div>
+            <div class="pill pill-3"><i class="fas fa-prescription-bottle"></i></div>
+        </div>
+    </section>
+
+    <!-- Medicine Carousel -->
+    <section class="medicine-carousel-section">
+        <h2 class="section-title">عروض الأدوية المميزة</h2>
+        <div class="carousel-container">
+            <div class="carousel-wrapper" id="medicineCarousel">
+                <!-- Medicines will be dynamically added here -->
+            </div>
+            <button class="carousel-btn prev" id="prevBtn">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            <button class="carousel-btn next" id="nextBtn">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- Medicines Grid -->
+    <section class="medicines-section" id="medicines">
+        <div class="container">
+            <h2 class="section-title">قائمة الأدوية</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">الكل</button>
+                <button class="filter-btn" data-category="pain">مسكنات</button>
+                <button class="filter-btn" data-category="antibiotic">مضادات حيوية</button>
+                <button class="filter-btn" data-category="vitamin">فيتامينات</button>
+                <button class="filter-btn" data-category="heart">قلب وأوعية</button>
+            </div>
+            <div class="medicines-grid" id="medicinesGrid">
+                <!-- Medicines will be dynamically added here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Shopping Cart -->
+    <div class="cart-overlay" id="cartOverlay">
+        <div class="cart-sidebar">
+            <div class="cart-header">
+                <h3>سلة التسوق</h3>
+                <button class="close-cart" id="closeCart">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <p class="empty-cart">السلة فارغة</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>الإجمالي:</span>
+                    <span id="cartTotal">0.00</span> <span>ريال</span>
+                </div>
+                <button class="btn-checkout">إتمام الطلب</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Message to Doctors Section -->
+    <section class="doctors-section" id="doctors">
+        <div class="container">
+            <h2 class="section-title">تواصل مع الأطباء</h2>
+            <div class="message-paper-container">
+                <div class="paper" id="messagePaper">
+                    <div class="paper-lines"></div>
+                    <textarea class="message-input" id="messageInput" placeholder="اكتب رسالتك للأطباء هنا..."></textarea>
+                    <div class="paper-footer">
+                        <input type="text" class="doctor-name" id="doctorName" placeholder="اسم الطبيب">
+                        <input type="text" class="patient-name" id="patientName" placeholder="اسم المريض">
+                    </div>
+                </div>
+                <button class="btn-send-message" id="sendMessageBtn">
+                    <i class="fas fa-paper-plane"></i>
+                    إرسال الرسالة
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>صيدلية الفجر</h4>
+                    <p>نحن ملتزمون بتقديم أفضل الخدمات الصيدلانية</p>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <a href="#home">الرئيسية</a>
+                    <a href="#medicines">الأدوية</a>
+                    <a href="#doctors">الأطباء</a>
+                </div>
+                <div class="footer-section">
+                    <h4>تواصل معنا</h4>
+                    <p><i class="fas fa-phone"></i> 00000000000</p>
+                    <p><i class="fas fa-envelope"></i> <a href="https://www.facebook.com/profile.php?id=61559077959649">صفحة الفيسبوك</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 صيدلية الفجر. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Medicine Details Modal -->
+    <div class="modal-overlay" id="medicineModal">
+        <div class="modal-content">
+            <button class="close-modal" id="closeModal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body" id="modalBody">
+                <!-- Medicine details will be shown here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
